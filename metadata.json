@@ -1,0 +1,5 @@
+{
+  "name": "PyMentor",
+  "description": "An expert AI tutor for the Python programming language. PyMentor can teach concepts, critique code, test your knowledge, and help you grow from a beginner to an advanced Python developer.",
+  "requestFramePermissions": []
+}
